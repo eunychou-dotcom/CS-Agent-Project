@@ -1,0 +1,105 @@
+{
+  "brand": "PowerBank",
+  "products": [
+    {
+      "name": "PowerMax 10K",
+      "price": 899,
+      "currency": "NTD",
+      "capacity": "10000mAh",
+      "features": ["輕巧便攜", "支援快速充電", "QC3.0"],
+      "description": "輕巧便攜，支援快速充電，10000mAh容量"
+    },
+    {
+      "name": "VoltCube Mini",
+      "price": 699,
+      "currency": "NTD",
+      "capacity": "5000mAh",
+      "features": ["超小體積", "雙USB輸出", "隨身攜帶"],
+      "description": "超小體積，方便隨身攜帶，雙USB輸出"
+    },
+    {
+      "name": "ChargePro X20",
+      "price": 1199,
+      "currency": "NTD",
+      "capacity": "20000mAh",
+      "weight": "400g",
+      "features": ["超大容量", "LED手電筒"],
+      "description": "超大容量20000mAh，附帶LED手電筒"
+    },
+    {
+      "name": "SlimPower Air",
+      "price": 799,
+      "currency": "NTD",
+      "capacity": "10000mAh",
+      "features": ["超薄設計", "支援iPhone", "支援Android"],
+      "description": "超薄設計，支援iPhone與Android裝置",
+      "recommended_for": "日常通勤"
+    },
+    {
+      "name": "QuickCharge Turbo",
+      "price": 1299,
+      "currency": "NTD",
+      "capacity": "15000mAh",
+      "features": ["PD快充", "QC3.0", "雙協定"],
+      "description": "PD快充與QC3.0雙協定，適合重度用戶"
+    },
+    {
+      "name": "EcoCharge 15K",
+      "price": 999,
+      "currency": "NTD",
+      "capacity": "15000mAh",
+      "features": ["環保材質", "中高容量"],
+      "description": "環保材質製成，15000mAh中高容量"
+    },
+    {
+      "name": "UltraBank Pro",
+      "price": 1490,
+      "currency": "NTD",
+      "capacity": "20000mAh",
+      "features": ["同時充3台設備", "內建Type-C線"],
+      "description": "可同時為3台設備充電，內建Type-C線"
+    },
+    {
+      "name": "LitePower Pocket",
+      "price": 599,
+      "currency": "NTD",
+      "capacity": "5000mAh",
+      "features": ["口袋型設計", "附贈收納袋"],
+      "description": "口袋型設計，輕便實用，附贈收納袋"
+    },
+    {
+      "name": "ThunderCell Z",
+      "price": 1090,
+      "currency": "NTD",
+      "capacity": "10000mAh",
+      "features": ["金屬外殼", "耐摔防刮", "Qi無線充電"],
+      "description": "金屬外殼設計，耐摔防刮，支援無線充電"
+    },
+    {
+      "name": "PowerNova Duo",
+      "price": 1399,
+      "currency": "NTD",
+      "capacity": "15000mAh",
+      "features": ["雙輸出埠", "數位電量顯示"],
+      "description": "雙輸出埠與數位電量顯示，適合商務人士"
+    }
+  ],
+  "policies": {
+    "warranty": {
+      "period": "1年",
+      "coverage": ["非人為損壞", "功能異常"],
+      "exclusions": ["人為損壞", "自然災害"]
+    },
+    "return": {
+      "period": "7天",
+      "conditions": ["官網購買", "產品未拆封或有瑕疵"],
+      "non_official_channel": "建議回原渠道處理"
+    },
+    "shipping": {
+      "free_threshold": 1000,
+      "shipping_fee": 60,
+      "carriers": ["黑貓宅急便", "7-11超商取貨"],
+      "processing_time": "1-2個工作天"
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+    "_description": "客服渠道串接管理設定檔，管理員可透過管理渠道聊天室動態控制 Agent 渠道",
+    "_last_updated": "",
+    "_updated_by": "",
+
+    "admin_channel": {
+        "_comment": "管理員專用渠道，用於透過聊天室控制 Agent 設定與渠道管理",
+        "enabled": true,
+        "platform": "line",
+        "channel_id": "",
+        "channel_secret": "",
+        "access_token": "",
+        "webhook_url": "",
+        "admin_users": [
+            {
+                "user_id": "",
+                "name": "",
+                "role": "super_admin"
+            }
+        ],
+        "available_commands": [
+            {
+                "command": "/status",
+                "description": "查看 Agent 目前狀態與各渠道連線狀況"
+            },
+            {
+                "command": "/switch_model <model_name>",
+                "description": "切換 Agent 使用的 LLM 模型（例如：/switch_model gpt-4o-mini）"
+            },
+            {
+                "command": "/set_param <param> <value>",
+                "description": "調整模型參數（例如：/set_param temperature 0.3）"
+            },
+            {
+                "command": "/enable_channel <channel>",
+                "description": "啟用指定客服渠道（例如：/enable_channel whatsapp）"
+            },
+            {
+                "command": "/disable_channel <channel>",
+                "description": "停用指定客服渠道（例如：/disable_channel wechat）"
+            },
+            {
+                "command": "/channel_stats",
+                "description": "查看各渠道的對話統計數據"
+            },
+            {
+                "command": "/broadcast <message>",
+                "description": "向所有活躍渠道推播公告訊息"
+            }
+        ]
+    },
+
+    "customer_channels": {
+        "_comment": "客戶端客服渠道設定，每個渠道獨立設定連線資訊",
+
+        "line": {
+            "enabled": true,
+            "display_name": "LINE",
+            "platform_config": {
+                "channel_id": "",
+                "channel_secret": "",
+                "access_token": "",
+                "webhook_url": "",
+                "liff_id": ""
+            },
+            "greeting_message": "歡迎來到 PowerBank 客服中心！請提供您的姓名與聯絡方式，我們將盡速為您服務 😊",
+            "max_concurrent_sessions": 100,
+            "session_timeout_minutes": 30
+        },
+
+        "whatsapp": {
+            "enabled": false,
+            "display_name": "WhatsApp",
+            "platform_config": {
+                "business_account_id": "",
+                "phone_number_id": "",
+                "access_token": "",
+                "webhook_url": "",
+                "webhook_verify_token": "",
+                "api_version": "v18.0"
+            },
+            "greeting_message": "歡迎來到 PowerBank 客服中心！請提供您的姓名與聯絡方式，我們將盡速為您服務。",
+            "max_concurrent_sessions": 100,
+            "session_timeout_minutes": 30
+        },
+
+        "wechat": {
+            "enabled": false,
+            "display_name": "WeChat",
+            "platform_config": {
+                "app_id": "",
+                "app_secret": "",
+                "token": "",
+                "encoding_aes_key": "",
+                "webhook_url": ""
+            },
+            "greeting_message": "欢迎来到 PowerBank 客服中心！请提供您的姓名与联络方式，我们将尽速为您服务。",
+            "max_concurrent_sessions": 100,
+            "session_timeout_minutes": 30
+        },
+
+        "web_chat": {
+            "enabled": false,
+            "display_name": "官網即時客服",
+            "platform_config": {
+                "widget_id": "",
+                "api_endpoint": "",
+                "cors_origins": ["https://www.powerbank.com"],
+                "websocket_url": ""
+            },
+            "greeting_message": "歡迎來到 PowerBank 線上客服！請問有什麼可以為您服務的嗎？",
+            "max_concurrent_sessions": 200,
+            "session_timeout_minutes": 20
+        }
+    },
+
+    "global_channel_config": {
+        "auto_reply_outside_hours": true,
+        "outside_hours_message": "感謝您的訊息！目前為非服務時間（服務時間：週一至週五 09:00-18:00），我們將於上班時間盡速回覆您。",
+        "service_hours": {
+            "timezone": "Asia/Taipei",
+            "weekday_start": "09:00",
+            "weekday_end": "18:00",
+            "weekend": false
+        },
+        "handoff_to_human": {
+            "enabled": true,
+            "trigger_keywords": ["轉接真人", "真人客服", "人工客服"],
+            "handoff_message": "好的，我現在為您轉接真人客服，請稍候片刻。"
+        }
+    }
+}

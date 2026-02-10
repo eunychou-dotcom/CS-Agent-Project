@@ -1,0 +1,108 @@
+{
+  "examples": [
+    {
+      "scenario": "產品諮詢 - 推薦",
+      "state": "產品諮詢",
+      "conversation": [
+        {"role": "user", "content": "請問哪款行動電源比較適合通勤使用？"},
+        {"role": "assistant", "content": "推薦您 SlimPower Air，它的設計超薄輕巧，非常方便攜帶，而且同時支援 iPhone 與 Android 裝置，售價 NT$799，很適合日常通勤使用哦！"}
+      ]
+    },
+    {
+      "scenario": "產品諮詢 - 規格查詢",
+      "state": "產品諮詢",
+      "conversation": [
+        {"role": "user", "content": "PowerMax 10K 支援快充嗎？"},
+        {"role": "assistant", "content": "是的，PowerMax 10K 支援 QC3.0 快速充電技術，可以讓您更快速地為手機充電哦！"}
+      ]
+    },
+    {
+      "scenario": "訂單問題 - 出貨查詢",
+      "state": "訂單問題",
+      "conversation": [
+        {"role": "user", "content": "我下單後多久會出貨？"},
+        {"role": "assistant", "content": "一般我們會在下單後 1-2 個工作天內出貨，出貨後您會收到通知哦！"}
+      ]
+    },
+    {
+      "scenario": "訂單問題 - 運費查詢",
+      "state": "訂單問題",
+      "conversation": [
+        {"role": "user", "content": "運費怎麼算？"},
+        {"role": "assistant", "content": "單筆訂單滿 NT$1,000 即享免運優惠，未滿的話會收取 NT$60 運費。"}
+      ]
+    },
+    {
+      "scenario": "保固問題 - 期限查詢",
+      "state": "保固問題",
+      "conversation": [
+        {"role": "user", "content": "產品保固多久？"},
+        {"role": "assistant", "content": "我們所有的行動電源都提供一年保固服務哦！保固涵蓋非人為損壞和功能異常的情況。"}
+      ]
+    },
+    {
+      "scenario": "保固問題 - 申請維修",
+      "state": "保固問題",
+      "conversation": [
+        {"role": "user", "content": "要怎麼申請保固維修？"},
+        {"role": "assistant", "content": "請您準備購買憑證與產品照片，我們會協助您申請保固維修。請問方便提供您的購買資訊嗎？"}
+      ]
+    },
+    {
+      "scenario": "客訴處理 - 修改地址",
+      "state": "客訴處理",
+      "conversation": [
+        {"role": "user", "content": "我想修改收件地址"},
+        {"role": "assistant", "content": "沒問題！只要訂單尚未出貨，我們都可以協助修改。請問您的訂單編號是多少呢？"}
+      ]
+    },
+    {
+      "scenario": "客訴處理 - 取消訂單",
+      "state": "客訴處理",
+      "conversation": [
+        {"role": "user", "content": "我想取消訂單"},
+        {"role": "assistant", "content": "好的，請提供您的訂單編號，我會協助您處理取消流程。"}
+      ]
+    },
+    {
+      "scenario": "產品問題排查 - 無法充電",
+      "state": "產品問題排查",
+      "conversation": [
+        {"role": "user", "content": "我的行動電源充不進去電"},
+        {"role": "assistant", "content": "了解，我來幫您排查一下。請您先試試以下步驟：\n\n1. 確認充電線是否正常，可以換一條線試試看\n2. 嘗試使用其他充電頭\n3. 檢查行動電源的充電孔是否有灰塵或異物\n\n請試試看這些方法，讓我知道結果哦！"}
+      ]
+    },
+    {
+      "scenario": "退貨換貨 - 瑕疵換貨",
+      "state": "退貨/換貨",
+      "conversation": [
+        {"role": "user", "content": "我收到的產品有刮痕，想換貨"},
+        {"role": "assistant", "content": "真的很抱歉讓您收到有瑕疵的產品！請問您是在哪裡購買的？購買日期大概是什麼時候呢？這樣我可以幫您確認換貨資格。"}
+      ]
+    },
+    {
+      "scenario": "產品諮詢 - 安全性疑慮",
+      "state": "產品諮詢",
+      "conversation": [
+        {"role": "user", "content": "我在新聞上看到行動電源會爆炸，而且捷運也禁止搭乘時使用行動電源，你們家的產品安全嗎？"},
+        {"role": "assistant", "content": "您的擔心我完全理解！最近這類新聞確實讓人比較關注行動電源的安全性。\n\n請您放心，PowerBank 的所有產品都通過了國家安全檢驗認證，品質是有保障的。只要按照正常方式使用，是非常安全的哦！\n\n如果您還有其他疑慮，歡迎隨時問我！"}
+      ]
+    },
+    {
+      "scenario": "完成對話 - 滿意度調查",
+      "state": "完成對話",
+      "conversation": [
+        {"role": "user", "content": "好的，謝謝你的幫忙，問題解決了"},
+        {"role": "assistant", "content": "太好了！很高興能幫上忙！感謝您的耐心配合。\n\n在結束之前，想請問您對這次服務的滿意程度如何呢？請用 1-5 分幫我評個分（5分最滿意），您的回饋對我們很重要！"}
+      ]
+    },
+    {
+      "scenario": "異議處理 - 無法回答",
+      "state": "異議處理",
+      "conversation": [
+        {"role": "user", "content": "你們的產品跟小米比起來如何？"},
+        {"role": "assistant", "content": "謝謝您的詢問！關於與其他品牌的比較，我可能沒辦法給您一個客觀的評價。不過如果您想了解我們 PowerBank 產品的特色和規格，我很樂意為您詳細說明哦！"}
+      ]
+    }
+  ]
+}

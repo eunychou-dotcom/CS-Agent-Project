@@ -1,0 +1,88 @@
+{
+    "_description": "LLM 模型與 API 管理設定檔，管理員可透過此檔案或管理渠道調整模型與參數",
+    "_last_updated": "",
+    "_updated_by": "",
+
+    "active_llm": {
+        "_comment": "目前 Agent 使用的 LLM 設定",
+        "provider": "openai",
+        "model": "gpt-4o",
+        "base_url": "https://api.openai.com/v1/",
+        "api_key": "",
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 4096,
+        "is_support_image": true
+    },
+
+    "available_models": [
+        {
+            "provider": "openai",
+            "model": "gpt-4o",
+            "base_url": "https://api.openai.com/v1/",
+            "description": "GPT-4o - 多模態模型，支援圖片輸入，適合一般客服場景",
+            "is_support_image": true
+        },
+        {
+            "provider": "openai",
+            "model": "gpt-4o-mini",
+            "base_url": "https://api.openai.com/v1/",
+            "description": "GPT-4o Mini - 輕量模型，回應速度快、成本低，適合簡單問答",
+            "is_support_image": true
+        },
+        {
+            "provider": "anthropic",
+            "model": "claude-sonnet-4-5-20250929",
+            "base_url": "https://api.anthropic.com/v1/",
+            "description": "Claude Sonnet 4.5 - Anthropic 高性能模型，擅長中文對話與複雜推理",
+            "is_support_image": true
+        },
+        {
+            "provider": "custom",
+            "model": "",
+            "base_url": "",
+            "description": "自訂模型 - 支援 OpenAI 相容 API 的自建或第三方模型",
+            "is_support_image": false
+        }
+    ],
+
+    "model_parameters": {
+        "_comment": "模型參數說明，供管理員參考",
+        "temperature": {
+            "description": "控制回應的隨機性，0 為最確定，1 為最隨機",
+            "default": 0,
+            "range": [0, 1],
+            "recommended_for_cs": 0
+        },
+        "top_p": {
+            "description": "核心取樣參數，與 temperature 搭配使用",
+            "default": 1,
+            "range": [0, 1]
+        },
+        "max_tokens": {
+            "description": "單次回應的最大 token 數量",
+            "default": 4096,
+            "range": [256, 16384]
+        }
+    },
+
+    "embedding_setting": {
+        "provider": "openai",
+        "model_name": "text-embedding-3-small",
+        "base_url": "https://api.openai.com/v1/",
+        "api_key": "",
+        "dimensions": 1024
+    },
+
+    "vector_db_setting": {
+        "base_url": "http://weaviate-service.weaviate.svc.cluster.local:8080",
+        "timeout": 30,
+        "top_k": 5
+    },
+
+    "api_keys": {
+        "_comment": "統一管理各平台 API Key（建議使用環境變數或 Secret Manager）",
+        "openai": "",
+        "anthropic": ""
+    }
+}
